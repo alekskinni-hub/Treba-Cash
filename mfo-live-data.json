@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-30T18:01:36.341762+00:00",
-  "count": 43,
+  "generatedAt": "2026-12-02T00:53:40.902761+00:00",
+  "count": 44,
   "offers": [
     {
       "id": 1147,
@@ -609,6 +609,25 @@
       "address": "01001, м. Київ, вул. Ірининська, 5/24, оф. 97а",
       "phone": "0 800 400004",
       "email": "info@turbogroshi.com.ua"
+    },
+    {
+      "id": 3055,
+      "name": "Loanplus",
+      "logo": "https://pdl-profit.com/uploads/2026-04-14/file_69de9c0296e7d.png",
+      "ref": "https://tds.pdl-profit.com?offerid=3055&affid=62311",
+      "sum": 20000,
+      "term": 80,
+      "rateMin": 3.6,
+      "rateMax": 547.5,
+      "badge": "Вигідні умови для нових клієнтів",
+      "badgeColor": "green",
+      "hasZeroBadge": true,
+      "goldBadgeText": "Перша позика під 0.01%*",
+      "legal": null,
+      "edrpou": null,
+      "address": null,
+      "phone": null,
+      "email": null
     },
     {
       "id": 3384,
