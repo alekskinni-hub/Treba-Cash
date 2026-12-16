@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T00:10:23.041805+00:00",
-  "count": 45,
+  "generatedAt": "2026-12-16T01:48:48.610330+00:00",
+  "count": 44,
   "offers": [
     {
       "id": 1147,
@@ -794,25 +794,6 @@
       "badgeColor": "green",
       "hasZeroBadge": false,
       "goldBadgeText": null,
-      "legal": null,
-      "edrpou": null,
-      "address": null,
-      "phone": null,
-      "email": null
-    },
-    {
-      "id": 3967,
-      "name": "Minibank",
-      "logo": "https://pdl-profit.com/uploads/2026-09-14/file_6aa7c57fa0b82.png",
-      "ref": "https://tds.pdl-profit.com?offerid=3967&affid=62311",
-      "sum": 50000,
-      "term": 30,
-      "rateMin": 36.5,
-      "rateMax": 365.0,
-      "badge": "До 50 000 ₴ на картку",
-      "badgeColor": "blue",
-      "hasZeroBadge": true,
-      "goldBadgeText": "Перша позика під 0.1%*",
       "legal": null,
       "edrpou": null,
       "address": null,
