@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T01:48:48.610330+00:00",
+  "generatedAt": "2026-12-16T16:35:40.652505+00:00",
   "count": 44,
   "offers": [
     {
@@ -406,12 +406,12 @@
       "name": "Clickcredit",
       "logo": "https://pdl-profit.com/uploads/2026-07-31/file_6a6cacdb3a608.png",
       "ref": "https://tds.pdl-profit.com?offerid=2368&affid=62311",
-      "sum": 30000,
+      "sum": 50000,
       "term": 365,
       "rateMin": 346.8,
       "rateMax": 365.0,
-      "badge": "До 12 місяців на повернення",
-      "badgeColor": "purple",
+      "badge": "До 50 000 ₴ на картку",
+      "badgeColor": "blue",
       "hasZeroBadge": false,
       "goldBadgeText": null,
       "legal": null,
