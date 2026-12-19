@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T11:52:16.957031+00:00",
-  "count": 44,
+  "generatedAt": "2026-12-19T11:21:23.865880+00:00",
+  "count": 43,
   "offers": [
     {
       "id": 1147,
@@ -189,25 +189,6 @@
       "legal": "ТОВ «СПОЖИВЧИЙ ЦЕНТР»",
       "edrpou": "37356833",
       "address": "01032, м. Київ, вул. Саксаганського, 133-А",
-      "phone": null,
-      "email": null
-    },
-    {
-      "id": 1668,
-      "name": "Tengo",
-      "logo": "https://pdl-profit.com/uploads/2026-12-08/file_6b1812fcb2ae5.png",
-      "ref": "https://tds.pdl-profit.com?offerid=1668&affid=62311",
-      "sum": 30000,
-      "term": 15,
-      "rateMin": 3.6,
-      "rateMax": 438.0,
-      "badge": "Швидке рішення за хвилини",
-      "badgeColor": "teal",
-      "hasZeroBadge": true,
-      "goldBadgeText": "Перша позика під 0.01%*",
-      "legal": "ТОВ «MILOAN»",
-      "edrpou": "40484607",
-      "address": "м. Київ, вул. Багговутівська, 17-21",
       "phone": null,
       "email": null
     },
