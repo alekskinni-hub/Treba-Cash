@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-21T13:58:26.071423+00:00",
-  "count": 43,
+  "generatedAt": "2026-12-22T13:19:11.115560+00:00",
+  "count": 40,
   "offers": [
     {
       "id": 1147,
@@ -18,25 +18,6 @@
       "legal": "ТОВ «ЛІНЕУРА УКРАЇНА»",
       "edrpou": "42753492",
       "address": "м. Київ, вул. Дніпровська наб., 25, п. 318",
-      "phone": null,
-      "email": null
-    },
-    {
-      "id": 1148,
-      "name": "MILOAN",
-      "logo": "https://pdl-profit.com/uploads/2026-11-16/file_6afb1416daca3.png",
-      "ref": "https://tds.pdl-profit.com?offerid=1148&affid=62311",
-      "sum": 30000,
-      "term": 15,
-      "rateMin": 3.6,
-      "rateMax": 609.5,
-      "badge": "Швидке рішення за хвилини",
-      "badgeColor": "teal",
-      "hasZeroBadge": true,
-      "goldBadgeText": "Перша позика під 0.01%*",
-      "legal": "ТОВ «MILOAN»",
-      "edrpou": "40484607",
-      "address": "м. Київ, вул. Багговутівська, 17-21",
       "phone": null,
       "email": null
     },
@@ -210,25 +191,6 @@
       "address": "02002, м. Київ, вул. Митрополита Андрея Шептицького, 4А",
       "phone": null,
       "email": null
-    },
-    {
-      "id": 1777,
-      "name": "Cashpoint",
-      "logo": "https://pdl-profit.com/uploads/2021-09-22/file_614afb3a806dd.png",
-      "ref": "https://tds.pdl-profit.com?offerid=1777&affid=62311",
-      "sum": 10000,
-      "term": 20,
-      "rateMin": 361.4,
-      "rateMax": 361.4,
-      "badge": "Швидке рішення за хвилини",
-      "badgeColor": "teal",
-      "hasZeroBadge": false,
-      "goldBadgeText": null,
-      "legal": "ТОВ «БІ ЕЛ ДЖІ МІКРОФІНАНС»",
-      "edrpou": null,
-      "address": "м. Київ, вул. Жилянська, 101, оф. 601",
-      "phone": "0 800 30 30 32",
-      "email": "office@cashpoint.ua"
     },
     {
       "id": 1903,
@@ -476,25 +438,6 @@
       "address": "01135, м. Київ, вул. Жилянська, 101, оф. 3",
       "phone": "+38 044 337 03 37",
       "email": "info@pango.com.ua"
-    },
-    {
-      "id": 2707,
-      "name": "Amigo",
-      "logo": "https://pdl-profit.com/uploads/2026-12-10/file_6b1a83a38d9ed.png",
-      "ref": "https://tds.pdl-profit.com?offerid=2707&affid=62311",
-      "sum": 7000,
-      "term": 360,
-      "rateMin": 292.0,
-      "rateMax": 876.0,
-      "badge": "До 12 місяців на повернення",
-      "badgeColor": "purple",
-      "hasZeroBadge": false,
-      "goldBadgeText": null,
-      "legal": "ТОВ «MILOAN»",
-      "edrpou": "40484607",
-      "address": "04107, м. Київ, вул. Багговутівська, 17-21",
-      "phone": "+380443370033",
-      "email": "info@amigo.com.ua"
     },
     {
       "id": 2717,
